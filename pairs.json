@@ -1,0 +1,5 @@
+[
+  {"a": "Payment is due within 30 days.", "b": "Payment must be made within thirty days.", "label": "same"},
+  {"a": "Payment is due within 30 days.", "b": "Payment is due within 60 days.", "label": "changed"},
+  {"a": "The tenant shall pay rent monthly.", "b": "The tenant may pay rent monthly.", "label": "changed"}
+]
